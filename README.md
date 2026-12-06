@@ -1,3 +1,3 @@
 # Loja-Vitual
 
-Texto alterado no repositorio local
+Texto alterado no repositorio
