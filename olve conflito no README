@@ -1,0 +1,15 @@
+[1mdiff --cc README.md[m
+[1mindex e74a010,6bbc118..0000000[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@@ -1,5 -1,3 +1,9 @@@[m
+  # Loja-Vitual[m
+  [m
+[32m++<<<<<<< HEAD[m
+[32m +Texto alterado no repositorio local[m
+[32m +[m
+[31m- Texto alterado via git hub[m
+[32m++Texto alterado via git hub[m
+[32m++=======[m
+[32m+ Texto alterado no repositorio[m
+[32m++>>>>>>> 5d1f90dccfadc6f3af407c69a042a59fbef7d85a[m
